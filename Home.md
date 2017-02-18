@@ -1,5 +1,16 @@
 I'm hoping to sum up some issues and fixes for Civ6 under Linux (and possibly MacOS) on this page
 
+# How to debug
+
+Run steam from a console, and check the output there for anything relevant when a crash happens.
+
+Go to your $STEAMLIBRARY/steamapps/common/Sid Meier's Civilization VI/steamassests/base/binarlies/linux directory. In there you should have a "core.12345" file (the 12345 will change, and will depend on the process ID of Civ when crashing).
+Run
+
+     gdb ../../../../Civ6 core.12345
+
+Once gdb has loaded, type `bt` and press enter, then copy + paste that backtrace here.
+
 ### Black screen when meeting leaders
 
 Any time you meet a new civ, you only see a black screen, and nothing displays until you press escape or randomly click. My best guess is that the graphics aren't loading correctly, but the interface is, as you can trigger the mouse-over sound effects from buttons if you get lucky. To fix this, make sure that leader animations are not set to disabled. It seems like any setting other than disabled is ok
