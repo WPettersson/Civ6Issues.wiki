@@ -11,6 +11,10 @@ Run
 
 Once gdb has loaded, type `bt` and press enter, then copy + paste that backtrace here.
 
+# Where do I put mods?
+
+    ~/.local/share/aspyr-media/Sid Meier's Civilization VI/Mods
+
 ### Black screen when meeting leaders
 
 Any time you meet a new civ, you only see a black screen, and nothing displays until you press escape or randomly click. My best guess is that the graphics aren't loading correctly, but the interface is, as you can trigger the mouse-over sound effects from buttons if you get lucky. To fix this, make sure that leader animations are not set to disabled. It seems like any setting other than disabled is ok
