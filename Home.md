@@ -4,7 +4,7 @@ I'm hoping to sum up some issues and fixes for Civ6 under Linux (and possibly Ma
 
 Run steam from a console, and check the output there for anything relevant when a crash happens.
 
-Go to your $STEAMLIBRARY/steamapps/common/Sid Meier's Civilization VI/steamassests/base/binarlies/linux directory. In there you should have a "core.12345" file (the 12345 will change, and will depend on the process ID of Civ when crashing).
+Go to your $STEAMLIBRARY/steamapps/common/Sid Meier's Civilization VI/steamassests/base/binarlies/linux directory. In there you should have a "core.12345" file. The 12345 will change, and will depend on the process ID of Civ when crashing. You will probably have multiple core files, one for each crash.
 Run
 
      gdb ../../../../Civ6 core.12345
